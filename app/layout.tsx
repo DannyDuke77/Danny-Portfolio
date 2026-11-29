@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
-import { Analytics } from "@vercel/analytics/next";
+import AnalyticsTracker from "./components/AnalyticsTracker";
 
 import Navbar from "./components/Navbar";
 import CVModal from "./components/modals/CVModal";
@@ -60,17 +60,7 @@ export default function RootLayout({
           <CVModal />
           <ImagesModal />
         </main>
-        
-        <Analytics
-          beforeSend={(event) => {
-            if (localStorage.getItem("ignore_analytics") === "true") {
-              return null;
-            }
-
-            return event;
-          }}
-        />
-
+        <AnalyticsTracker />
       </body>
     </html>
   );
