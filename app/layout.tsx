@@ -60,7 +60,17 @@ export default function RootLayout({
           <CVModal />
           <ImagesModal />
         </main>
-        <Analytics />
+        
+        <Analytics
+          beforeSend={(event) => {
+            if (localStorage.getItem("ignore_analytics") === "true") {
+              return null;
+            }
+
+            return event;
+          }}
+        />
+
       </body>
     </html>
   );
