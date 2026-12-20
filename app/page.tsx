@@ -23,7 +23,7 @@ const Home = () => {
     { name: "Email", description: "dangitau9824@gmail.com", href: "mailto:dangitau9824@gmail.com", icon: GmailIcon },
     { name: "Phone", description: "+254 703 509 598", href: "tel:+254703509598", icon: Phone },
     { name: "WhatsApp", description: "Chat with me", href: `https://wa.me/254703509598?text=${message}`, icon: WhatsappIcon, external: true },
-    { name: "LinkedIn", description: "Let's connect", href: "http://www.linkedin.com/in/daniel-g-76ab1b246", icon: LinkedinIcon, external: true },
+    { name: "LinkedIn", description: "Let's connect", href: "http://www.linkedin.com/in/gitau-daniel", icon: LinkedinIcon, external: true },
     { name: "GitHub", description: "Check out my projects", href: "https://github.com/dannyduke77", icon: GithubIcon, external: true },
   ];
 

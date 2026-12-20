@@ -24,7 +24,7 @@ const Typewriter = () => {
       />
       <span
         aria-hidden="true"
-        className="inline-block h-[1em] w-[0.5ch] animate-pulse bg-stone-500 dark:bg-stone-400"
+        className="inline-block h-[1em] w-[0.5ch] animate-pulse bg-stone-500 dark:bg-stone-400"      
       />
     </span>
   );
